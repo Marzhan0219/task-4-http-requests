@@ -16,11 +16,11 @@
     <input id="userName" type="text" value="Анна">
     <br><br>
 
-    <button onclick="sendRequest('GET')">GET</button>
-    <button onclick="sendRequest('GET', true)">GET по ID</button>
-    <button onclick="sendRequest('POST')">POST</button>
-    <button onclick="sendRequest('PUT')">PUT</button>
-    <button onclick="sendRequest('DELETE')">DELETE</button>
+    <button id="getUsers" type="button">GET</button>
+    <button id="getUser" type="button">GET по ID</button>
+    <button id="addUser" type="button">POST</button>
+    <button id="updateUser" type="button">PUT</button>
+    <button id="deleteUser" type="button">DELETE</button>
 
     <p id="request">Запрос:</p>
     <p id="status" aria-live="polite">Статус:</p>
@@ -60,6 +60,12 @@
                 document.getElementById("result").textContent = "Проверь, запущен ли сервер.";
             }
         }
+
+        document.getElementById("getUsers").addEventListener("click", () => sendRequest("GET"));
+        document.getElementById("getUser").addEventListener("click", () => sendRequest("GET", true));
+        document.getElementById("addUser").addEventListener("click", () => sendRequest("POST"));
+        document.getElementById("updateUser").addEventListener("click", () => sendRequest("PUT"));
+        document.getElementById("deleteUser").addEventListener("click", () => sendRequest("DELETE"));
     </script>
 </body>
 </html>
