@@ -4,6 +4,8 @@
 
 Исходный репозиторий: [node-bek](https://github.com/ruslan20200/node-bek).
 
+Исходное задание: [Muhadev-dev/task-4-http-requests](https://github.com/Muhadev-dev/task-4-http-requests).
+
 **Технологии:** Node.js, HTML, JavaScript.
 
 ```sh
